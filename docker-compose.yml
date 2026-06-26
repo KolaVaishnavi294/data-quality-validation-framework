@@ -1,0 +1,6 @@
+services:
+  validator:
+    build: .
+
+    volumes:
+      - ./examples:/app/examples
