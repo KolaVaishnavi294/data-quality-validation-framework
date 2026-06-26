@@ -26,6 +26,17 @@ The framework generates machine-readable JSON reports that can be integrated wit
 
 ---
 
+## Technologies Used
+
+* Python 3.11
+* Pandas
+* PyYAML
+* Pytest
+* Docker
+* Docker Compose
+
+---
+
 ## Project Structure
 
 ```
@@ -167,17 +178,6 @@ examples/report.json
 
 ---
 
-## Technologies Used
-
-* Python 3.11
-* Pandas
-* PyYAML
-* Pytest
-* Docker
-* Docker Compose
-
----
-
 ## Future Improvements
 
 * Polars support
@@ -188,16 +188,3 @@ examples/report.json
 * Logging support
 * Parallel execution
 * Custom expectation plugins
-
----
-
-## Author
-
-Developed as a Data Engineering project to demonstrate:
-
-* Defensive Data Engineering
-* Data Contracts
-* Validation Framework Design
-* Object-Oriented Programming
-* Declarative Configuration
-* Dockerized Data Pipelines
