@@ -1,4 +1,4 @@
-# Data Quality Validation Framework
+# Data Quality Validation Framework with Python and Pandas
 
 A reusable and extensible Data Quality Validation Framework built using Python and Pandas. This framework allows users to define data quality rules using declarative YAML configurations and validate datasets against those rules.
 
